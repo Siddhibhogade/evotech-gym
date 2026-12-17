@@ -1,13 +1,16 @@
-# Gold's Gym Ravet — Member Engagement Frontend
 
-A responsive Next.js frontend for a Gold's Gym Ravet member journey: member registration, BCA appointment booking, health history, informed consent, member concerns, fitness testing, feedback, BCA management and member records.
+# Gold's Gym Ravet — Member Engagement Platform
+
+A responsive Next.js frontend combining member engagement workflows and personal training management for Gold's Gym Ravet.
 
 ## Requirements
-- Node.js 20 LTS or newer
+- Node.js 20.9 or newer
 - npm
+- VS Code (recommended)
 
 ## Run locally
-Open this folder (the one containing `package.json`) in VS Code. In Terminal → New Terminal, run:
+
+Open the folder containing `package.json` in VS Code. In the terminal, run:
 
 ```bash
 npm install
@@ -16,34 +19,36 @@ npm run dev
 
 Open http://localhost:3000.
 
-If PowerShell cannot resolve npm but Node.js is installed in the default Windows location, use:
+## Included features
 
-```powershell
-$env:Path = "C:\Program Files\nodejs;" + $env:Path
-& "C:\Program Files\nodejs\npm.cmd" install
-& "C:\Program Files\nodejs\npm.cmd" run dev
-```
+### Member Engagement
+- Member registration and records
+- BCA appointment booking and confirmation
+- Health history questionnaire
+- Informed consent with typed signature and date
+- Member goals and concerns
+- Fitness testing and trainer assessment
+- Fitness feedback
+- BCA management
 
-## Main files
-- `app/page.tsx` — all screens, navigation, form fields and client-side workflows.
-- `app/globals.css` — responsive layout, styling, mobile navigation, print layout.
-- `app/layout.tsx` — browser title and metadata.
-- `public/golds-gym-logo.webp` — the Gold's Gym logo image supplied for this project.
+### Personal Training Platform
+- Demo login with Owner, Branch Manager and Trainer roles
+- PT session scheduling and management
+- PT feedback
+- Simulated WhatsApp reminder queue
+- Campaign management
+- Branch settings and CSV reports
 
-## Included screens
-1. Branch dashboard
-2. Member registration and BCA booking
-3. Health history questionnaire (18 Yes/No questions based on the supplied form)
-4. Informed consent (programme information, acknowledgement, typed signature and date)
-5. Booking confirmation
-6. Member goals and concerns
-7. Fitness test and trainer assessment (step-up, push-ups, squats, leg press, chest press, stand-and-reach, trainer notes)
-8. Fitness feedback
-9. BCA management
-10. Member management
+## Health history and consent
 
-## Display accessibility
-The header includes zoom controls from 80% to 130%, reset zoom, responsive layouts for mobile/tablet/desktop, and print styles for forms.
+The platform includes health history and informed consent workflows. Booking and session completion can be configured to require completed forms.
 
-## Important production notes
-This is a frontend prototype. Member records are stored in the current browser's localStorage and are not synchronized across users/devices. It does not yet include authentication, role-based access, a database, secure medical-data storage, appointment availability checks, payment processing, real WhatsApp reminders, file uploads to a server, or electronic-signature compliance. Connect a secure backend and have Gold's Gym's authorized management/legal team approve the consent text and health-data handling before using real member data. Do not use the sample frontend as a substitute for medical advice or physician clearance.
+## Important technical notes
+
+This is a frontend prototype. Some features use fictional sample data and browser localStorage. It does not yet provide production authentication, secure shared database storage, live WhatsApp integration, payment processing or secure medical-data management.
+
+Before using real member information, integrate a secure backend, implement role-based access and obtain approval from authorized Gold's Gym management for the consent wording and health-data handling.
+
+## Deployment
+
+Push the integrated project to GitHub and import the repository into Vercel.
